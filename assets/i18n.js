@@ -131,7 +131,16 @@ const I18N = {
   "mock_total": "Total",
   "mock_pay": "Encaisser",
   "mock_sync": "Hors-ligne · synchronisation auto",
-  "doc_title": "Bi3Cash — Caisse & gestion pour restaurants, cafés et commerces"
+  "doc_title": "Bi3Cash — Caisse & gestion pour restaurants, cafés et commerces",
+  "gal_title": "Une caisse, tous les métiers",
+  "gal_sub": "Du restaurant familial au café de quartier et à la boulangerie du matin, Bi3Cash épouse votre rythme de travail.",
+  "gal_restaurant_d": "Service en salle, tajines et additions sans stress, même aux heures de pointe.",
+  "gal_cafe_d": "Thé à la menthe, espresso et croissants : encaissez vite, servez chaud.",
+  "gal_bakery_d": "Khobz, msemen et chebakia dès l'aube — le stock suit tout seul.",
+  "alt_hero": "Un restaurateur marocain souriant utilise la caisse tactile Bi3Cash dans son restaurant à Casablanca",
+  "alt_restaurant": "Salle de restaurant marocain élégante avec zelliges, lampes en laiton et caisse tactile sur le comptoir",
+  "alt_cafe": "Barista versant un thé à la menthe derrière le comptoir d'un café marocain ensoleillé",
+  "alt_bakery": "Boulanger devant une vitrine de croissants, msemen, baghrir et chebakia dans une boulangerie marocaine"
  },
  "en": {
   "nav_features": "Features",
@@ -265,7 +274,16 @@ const I18N = {
   "mock_total": "Total",
   "mock_pay": "Charge",
   "mock_sync": "Offline · auto sync",
-  "doc_title": "Bi3Cash — Till & management for restaurants, cafés and businesses"
+  "doc_title": "Bi3Cash — Till & management for restaurants, cafés and businesses",
+  "gal_title": "One till, every trade",
+  "gal_sub": "From the family restaurant to the neighbourhood café and the morning bakery, Bi3Cash fits the way you work.",
+  "gal_restaurant_d": "Table service, tagines and bills without the stress — even at peak hours.",
+  "gal_cafe_d": "Mint tea, espresso and croissants: check out fast, serve it hot.",
+  "gal_bakery_d": "Khobz, msemen and chebakia from dawn — stock keeps up on its own.",
+  "alt_hero": "A smiling Moroccan restaurant owner uses the Bi3Cash touchscreen till in his Casablanca restaurant",
+  "alt_restaurant": "Elegant Moroccan restaurant dining room with zellige tiles, brass lamps and a touchscreen till on the counter",
+  "alt_cafe": "A barista pouring mint tea behind the counter of a sunlit Moroccan café",
+  "alt_bakery": "A baker at a display of croissants, msemen, baghrir and chebakia in a Moroccan bakery"
  },
  "ar": {
   "nav_features": "المزايا",
@@ -399,7 +417,16 @@ const I18N = {
   "mock_total": "المجموع",
   "mock_pay": "استخلاص",
   "mock_sync": "بدون اتصال · مزامنة تلقائية",
-  "doc_title": "Bi3Cash — صندوق وتدبير للمطاعم والمقاهي والمحلات"
+  "doc_title": "Bi3Cash — صندوق وتدبير للمطاعم والمقاهي والمحلات",
+  "gal_title": "صندوق واحد، كل الحرف",
+  "gal_sub": "من المطعم العائلي إلى مقهى الحي ومخبزة الصباح، يتكيّف Bi3Cash مع إيقاع عملك.",
+  "gal_restaurant_d": "خدمة الصالة والطواجن والفواتير دون ضغط، حتى في أوقات الذروة.",
+  "gal_cafe_d": "أتاي بالنعناع وإسبريسو وكرواسون: اقبض بسرعة وقدّم ساخنًا.",
+  "gal_bakery_d": "الخبز والمسمن والشباكية منذ الفجر — والمخزون يتتبّع وحده.",
+  "alt_hero": "صاحب مطعم مغربي مبتسم يستعمل صندوق Bi3Cash اللمسي في مطعمه بالدار البيضاء",
+  "alt_restaurant": "صالة مطعم مغربي أنيقة بزليج ومصابيح نحاسية وصندوق لمسي على المنضدة",
+  "alt_cafe": "نادل يسكب أتاي بالنعناع خلف منضدة مقهى مغربي مشمس",
+  "alt_bakery": "خبّاز أمام واجهة كرواسون ومسمن وبغرير وشباكية في مخبزة مغربية"
  },
  "es": {
   "nav_features": "Funciones",
@@ -533,7 +560,16 @@ const I18N = {
   "mock_total": "Total",
   "mock_pay": "Cobrar",
   "mock_sync": "Sin conexión · sincronización automática",
-  "doc_title": "Bi3Cash — Caja y gestión para restaurantes, cafés y comercios"
+  "doc_title": "Bi3Cash — Caja y gestión para restaurantes, cafés y comercios",
+  "gal_title": "Una caja, todos los oficios",
+  "gal_sub": "Del restaurante familiar al café del barrio y la panadería de la mañana, Bi3Cash se adapta a tu ritmo de trabajo.",
+  "gal_restaurant_d": "Servicio de sala, tajines y cuentas sin estrés, incluso en horas punta.",
+  "gal_cafe_d": "Té a la menta, espresso y cruasanes: cobra rápido, sirve caliente.",
+  "gal_bakery_d": "Khobz, msemen y chebakia desde el amanecer: el stock se sigue solo.",
+  "alt_hero": "Un restaurador marroquí sonriente usa la caja táctil Bi3Cash en su restaurante de Casablanca",
+  "alt_restaurant": "Comedor de restaurante marroquí elegante con zellige, lámparas de latón y caja táctil en la barra",
+  "alt_cafe": "Un barista sirviendo té a la menta tras la barra de un café marroquí soleado",
+  "alt_bakery": "Un panadero junto a un escaparate de cruasanes, msemen, baghrir y chebakia en una panadería marroquí"
  },
  "zgh": {
   "nav_features": "ⵜⵉⵎⵙⴽⵏⵉⵡⵉⵏ",
@@ -667,6 +703,15 @@ const I18N = {
   "mock_total": "ⴰⵎⵓⵜⵜⵔ",
   "mock_pay": "ⵙⵜⵅⵍⵚ",
   "mock_sync": "ⴱⵍⴰ ⴰⵎⵢⴰⵡⴰⴹ · ⴰⵎⵣⴰⵎⴰⵏ ⵙ ⵡⵓⵙⵙⴰⵏ",
-  "doc_title": "Bi3Cash — ⴰⵙⵏⴼⵍ ⴷ ⵓⵙⵡⵓⴷⴷⵓ ⵉ ⵉⵎⵙⵡⴰⵜⵏ, ⵉⵇⵀⵡⵉⵢⵏ ⴷ ⵜⵀⴰⵏⵓⵜⵉⵏ"
+  "doc_title": "Bi3Cash — ⴰⵙⵏⴼⵍ ⴷ ⵓⵙⵡⵓⴷⴷⵓ ⵉ ⵉⵎⵙⵡⴰⵜⵏ, ⵉⵇⵀⵡⵉⵢⵏ ⴷ ⵜⵀⴰⵏⵓⵜⵉⵏ",
+  "gal_title": "ⵢⴰⵏ ⵓⵙⵏⴼⵍ, ⴽⵓⵍⵍⵓ ⵜⵉⵃⵓⵏⴰ",
+  "gal_sub": "ⵙⴳ ⵓⵎⵙⵡⴰ ⴰⵏⵓⵙⵙⴰⵏ ⴰⵔ ⴰⵇⵀⵡⴰ ⵏ ⵜⵎⴰⵣⵉⵔⵜ ⴷ ⵜⵎⵅⴱⴰⵣⵜ ⵏ ⵜⵉⴼⴰⵡⵜ, ⵉⵜⵜⵎⵙⴰⵙⴰ Bi3Cash ⴷ ⵜⵡⵓⵔⵉ ⵏⵏⴽ.",
+  "gal_restaurant_d": "ⴰⵙⴼⵔⵓⵛ ⵏ ⵜⵙⴰⵍⵜ, ⵉⵟⴰⵊⵉⵏⵏ ⴷ ⵉⵃⵙⴰⴱⵏ ⴱⵍⴰ ⴰⵙⵔⴳⵍ, ⵓⵍⴰ ⴳ ⵜⵙⴰⵄⴰⵜ ⵏ ⵓⵎⵣⵔⵓⵢ.",
+  "gal_cafe_d": "ⴰⵜⴰⵢ ⵙ ⵏⵏⵄⵏⴰⵄ, ⵉⵙⴱⵔⵉⵙⵓ ⴷ ⵉⴽⵔⵡⴰⵙⴰⵏⵏ: ⵙⵙⵏⴼⵍ ⵙ ⵜⵥⵥⵉⵟ, ⵙⵙⵉⵔⴷ ⵉⵔⵖⴰⵏ.",
+  "gal_bakery_d": "ⴰⵖⵔⵓⵎ, ⵉⵎⵙⵎⵎⵏⵏ ⴷ ⵛⵛⴱⴰⴽⵉⵢⴰ ⵙⴳ ⵜⵉⴼⴰⵡⵜ — ⴰⵙⵟⵓⴽ ⵉⵜⵜⴹⴼⴰⵕ ⵡⵃⴷⵓⵜ.",
+  "alt_hero": "ⴱⴰⴱ ⵏ ⵓⵎⵙⵡⴰ ⴰⵎⵖⵔⴰⴱⵉ ⵉⵜⵜⴰⴹⵚⴰⵏ ⵉⵙⵙⵎⵔⵙ ⴰⵙⵏⴼⵍ ⴰⵍⵍⵎⵙⴰⵏ Bi3Cash ⴳ ⵓⵎⵙⵡⴰ ⵏⵏⵙ ⴳ ⵜⵖⵔⵎⵜ ⵜⴰⵎⵍⵍⴰⵍⵜ",
+  "alt_restaurant": "ⵜⴰⵙⴰⵍⵜ ⵏ ⵓⵎⵙⵡⴰ ⴰⵎⵖⵔⴰⴱⵉ ⵙ ⵓⵣⵍⵍⵉⵊ ⴷ ⵜⵉⴼⴰⵡⵉⵏ ⵏ ⵏⵏⵃⴰⵙ ⴷ ⵓⵙⵏⴼⵍ ⴰⵍⵍⵎⵙⴰⵏ",
+  "alt_cafe": "ⴰⵎⵙⵡⴰ ⵉⵙⴽⴽⴰⵏ ⴰⵜⴰⵢ ⵙ ⵏⵏⵄⵏⴰⵄ ⴷⴼⴼⵉⵔ ⵏ ⵓⵎⵏⴰⵕ ⵏ ⵢⴰⵏ ⵓⵇⵀⵡⴰ ⴰⵎⵖⵔⴰⴱⵉ",
+  "alt_bakery": "ⴰⵎⵅⴱⴰⵣ ⴷⴰⵜ ⵏ ⵜⵡⵉⵜⵔⵉⵏⵜ ⵏ ⵉⴽⵔⵡⴰⵙⴰⵏⵏ, ⵉⵎⵙⵎⵎⵏⵏ, ⵉⴱⵖⵔⵉⵔⵏ ⴷ ⵛⵛⴱⴰⴽⵉⵢⴰ ⴳ ⵜⵎⵅⴱⴰⵣⵜ ⵜⴰⵎⵖⵔⴰⴱⵉⵜ"
  }
 };
