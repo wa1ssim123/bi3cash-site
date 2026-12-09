@@ -4,19 +4,65 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bi3Cash — Caisse & gestion pour restaurants, cafés et commerces</title>
-<meta name="description" content="Bi3Cash : la caisse et l'application de gestion pour restaurants, cafés, fast-foods, boulangeries, bars et food trucks. Fonctionne hors-ligne, en 5 langues.">
+<meta name="description" content="Bi3Cash : la caisse et l'application de gestion pour restaurants, cafés, fast-foods, boulangeries, bars et food trucks. Fonctionne hors-ligne, en 5 langues. Plan gratuit, Premium 40 DH/mois.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://bi3cash.com/">
+<meta name="theme-color" content="#14110D">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bi3Cash">
+<meta property="og:url" content="https://bi3cash.com/">
+<meta property="og:title" content="Bi3Cash — Caisse & gestion pour restaurants, cafés et commerces">
+<meta property="og:description" content="Bi3Cash encaisse, suit votre stock, vos clients et vos fournisseurs, imprime vos factures — même sans internet. En 5 langues, pensée pour le Maroc.">
+<meta property="og:image" content="https://bi3cash.com/assets/logo.png">
+<meta property="og:locale" content="fr_MA">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Bi3Cash — Caisse & gestion pour restaurants, cafés et commerces">
+<meta name="twitter:description" content="La caisse qui gère tout votre commerce — même sans internet. Plan gratuit, Premium 40 DH/mois, 15 jours d'essai sans carte.">
+<meta name="twitter:image" content="https://bi3cash.com/assets/logo.png">
 <link rel="icon" type="image/png" href="assets/icone.png">
 <link rel="apple-touch-icon" href="assets/icone.png">
+<link rel="preload" as="image" href="assets/photo-hero.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700;800&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "Bi3Cash",
+      "url": "https://bi3cash.com/",
+      "logo": "https://bi3cash.com/assets/logo.png",
+      "email": "bonjour@bi3cash.com",
+      "parentOrganization": { "@type": "Organization", "name": "Horenza" },
+      "address": { "@type": "PostalAddress", "addressLocality": "Casablanca", "addressCountry": "MA" }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Bi3Cash",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Android, iOS, Web",
+      "url": "https://bi3cash.com/",
+      "inLanguage": ["fr", "ar", "en", "es", "zgh"],
+      "description": "Application de caisse et de gestion pour restaurants, cafés, fast-foods, boulangeries, bars et food trucks. Fonctionne hors-ligne.",
+      "publisher": { "@type": "Organization", "name": "Horenza" },
+      "offers": [
+        { "@type": "Offer", "name": "Gratuit", "price": "0", "priceCurrency": "MAD" },
+        { "@type": "Offer", "name": "Premium — mensuel", "price": "40", "priceCurrency": "MAD" },
+        { "@type": "Offer", "name": "Premium — annuel", "price": "400", "priceCurrency": "MAD" }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body>
 
-<header>
+<header id="siteHeader">
   <div class="wrap header-in">
-    <a href="#top" aria-label="Bi3Cash"><img class="logo-img" src="assets/logo.png" alt="Bi3Cash"></a>
+    <a href="#top" aria-label="Bi3Cash"><img class="logo-img" src="assets/logo-small.png" alt="Bi3Cash" width="132" height="88"></a>
     <button class="burger" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     <nav class="main">
       <a href="#fonctionnalites" data-i18n="nav_features">Fonctionnalités</a>
@@ -40,20 +86,22 @@
 
   <!-- HERO -->
   <div class="hero">
+    <div class="aurora" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span><span class="sheen"></span></div>
     <div class="wrap hero-grid">
       <div class="reveal in">
         <span class="badge" data-i18n="hero_badge">Caisse & gestion pour commerces — Maroc</span>
         <h1 data-i18n="hero_title">La caisse qui gère tout votre commerce.</h1>
+        <span class="h1-rule" aria-hidden="true"></span>
         <p class="sub" data-i18n="hero_sub">Bi3Cash encaisse, suit votre stock, vos clients et vos fournisseurs, imprime vos factures — même sans internet.</p>
         <div class="cta-row">
-          <a class="btn gold" href="https://charming-toffee-105885.netlify.app/" target="_blank" rel="noopener" data-i18n="hero_cta_app">Ouvrir l'application</a>
+          <a class="btn gold shine" href="https://charming-toffee-105885.netlify.app/" target="_blank" rel="noopener" data-i18n="hero_cta_app">Ouvrir l'application</a>
           <a class="btn ghost" href="#fonctionnalites" data-i18n="hero_cta_feat">Découvrir les fonctionnalités</a>
         </div>
         <p class="hero-note" data-i18n="hero_note">Plan gratuit · Premium : 15 jours d'essai gratuit, sans carte bancaire</p>
         <p class="hero-note" data-i18n="platform_note">Bientôt sur Google Play — l'iPhone arrive ensuite.</p>
       </div>
       <div class="phone-stage reveal in">
-        <div class="phone" aria-hidden="true">
+        <div class="phone" id="phoneMock">
           <div class="screen">
             <div class="screen-top">
               <div class="shop" data-i18n="mock_shop">Chez Yasmine — Caisse</div>
@@ -69,14 +117,19 @@
               <div class="row"><span>Café espresso × 2</span><span>24 DH</span></div>
               <div class="row"><span>Jus d'orange × 1</span><span>20 DH</span></div>
               <div class="row"><span>Croissant × 2</span><span>16 DH</span></div>
-              <div class="row total"><span data-i18n="mock_total">Total</span><span>60 DH</span></div>
+              <div class="row total"><span data-i18n="mock_total">Total</span><span><span class="js-total">60</span> DH</span></div>
             </div>
+            <div class="toast" id="saleToast" aria-hidden="true"><i></i><span class="toast-txt"></span></div>
             <div class="pay" data-i18n="mock_pay">Encaisser</div>
           </div>
         </div>
       </div>
     </div>
     <div class="wrap">
+      <figure class="hero-photo reveal">
+        <img id="heroPhoto" src="assets/photo-hero.jpg" alt="Un restaurateur marocain souriant utilise la caisse tactile Bi3Cash dans son restaurant à Casablanca" data-i18n-alt="alt_hero" width="1600" height="900" fetchpriority="high">
+        <span class="photo-shine" aria-hidden="true"></span>
+      </figure>
       <div class="strip">
         <span class="lbl" data-i18n="strip_label">Conçue pour</span>
         <span class="chip"><svg viewBox="0 0 24 24"><path d="M4 3v7a2 2 0 0 0 2 2h0a2 2 0 0 0 2-2V3M6 3v18M18 3c-2 0-3 2.5-3 5v4h3v9M18 3v9"/></svg><span data-i18n="type_restaurant">Restaurants</span></span>
@@ -85,6 +138,32 @@
         <span class="chip"><svg viewBox="0 0 24 24"><path d="M12 4a8 6 0 1 1 0 12 8 6 0 0 1 0-12zM9 9l1.5 1.5M13 8l1.5 1.5M10 13l1.5 1.5"/></svg><span data-i18n="type_bakery">Boulangeries</span></span>
         <span class="chip"><svg viewBox="0 0 24 24"><path d="M5 3h14l-6.5 8v8M9 21h6M12 11v10"/></svg><span data-i18n="type_bar">Bars</span></span>
         <span class="chip"><svg viewBox="0 0 24 24"><path d="M3 16V8h11v8M14 10h4l3 3v3h-7M7.5 19a1.8 1.8 0 1 0 0-3.6 1.8 1.8 0 0 0 0 3.6zM17.5 19a1.8 1.8 0 1 0 0-3.6 1.8 1.8 0 0 0 0 3.6z"/></svg><span data-i18n="type_foodtruck">Food trucks</span></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- MARQUEE -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <div class="marquee-set">
+        <span data-i18n="f1t">Caisse qui ne s'arrête jamais</span><i>◆</i>
+        <span data-i18n="f3t"></span><i>◆</i>
+        <span data-i18n="f5t"></span><i>◆</i>
+        <span data-i18n="f6t"></span><i>◆</i>
+        <span data-i18n="f7t"></span><i>◆</i>
+        <span data-i18n="f9t"></span><i>◆</i>
+        <span data-i18n="f2t"></span><i>◆</i>
+        <span data-i18n="f10t"></span><i>◆</i>
+      </div>
+      <div class="marquee-set">
+        <span data-i18n="f1t">Caisse qui ne s'arrête jamais</span><i>◆</i>
+        <span data-i18n="f3t"></span><i>◆</i>
+        <span data-i18n="f5t"></span><i>◆</i>
+        <span data-i18n="f6t"></span><i>◆</i>
+        <span data-i18n="f7t"></span><i>◆</i>
+        <span data-i18n="f9t"></span><i>◆</i>
+        <span data-i18n="f2t"></span><i>◆</i>
+        <span data-i18n="f10t"></span><i>◆</i>
       </div>
     </div>
   </div>
@@ -104,11 +183,11 @@
   <!-- FEATURES -->
   <section id="fonctionnalites">
     <div class="wrap">
-      <p class="kicker">Bi3Cash</p>
+      <p class="kicker reveal">Bi3Cash</p>
       <h2 class="sec-title reveal" data-i18n="feat_title">Tout ce qu'il faut, devant vous</h2>
       <p class="sec-sub reveal" data-i18n="feat_sub">Une seule application pour vendre, acheter, facturer et piloter votre commerce.</p>
       <div class="grid">
-        <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24"><path d="M5 12a10 10 0 0 1 14 0M8.5 15.5a5.5 5.5 0 0 1 7 0"/><circle cx="12" cy="19" r="1.4"/><path d="M3 3l18 18"/></svg></div><h3 data-i18n="f1t">Caisse hors-ligne</h3><p data-i18n="f1d"></p></div>
+        <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24"><path d="M5 12a10 10 0 0 1 14 0M8.5 15.5a5.5 5.5 0 0 1 7 0"/><circle cx="12" cy="19" r="1.4"/><path d="M3 3l18 18"/></svg></div><h3 data-i18n="f1t">Caisse qui ne s'arrête jamais</h3><p data-i18n="f1d"></p></div>
         <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M8 15h5"/></svg></div><h3 data-i18n="f2t"></h3><p data-i18n="f2d"></p></div>
         <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 7V5a1 1 0 0 1 1-1h2M17 4h2a1 1 0 0 1 1 1v2M20 17v2a1 1 0 0 1-1 1h-2M7 20H5a1 1 0 0 1-1-1v-2M7 8v8M11 8v8M15 8v8M18 8v8"/></svg></div><h3 data-i18n="f3t"></h3><p data-i18n="f3d"></p></div>
         <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 20a5.5 5.5 0 0 1 11 0M16 4.5a3.2 3.2 0 0 1 0 6M17.5 14.7a5.5 5.5 0 0 1 3 5.3"/></svg></div><h3 data-i18n="f4t"></h3><p data-i18n="f4d"></p></div>
@@ -122,10 +201,42 @@
     </div>
   </section>
 
+  <!-- GALLERY / POUR QUI -->
+  <section id="galerie" class="gallery-sec">
+    <div class="wrap">
+      <p class="kicker reveal">Bi3Cash</p>
+      <h2 class="sec-title reveal" data-i18n="gal_title">Une caisse, tous les métiers</h2>
+      <p class="sec-sub reveal" data-i18n="gal_sub">Du restaurant familial au café de quartier et à la boulangerie du matin, Bi3Cash épouse votre rythme de travail.</p>
+      <div class="gallery">
+        <figure class="gcard reveal">
+          <img src="assets/photo-restaurant.jpg" alt="Salle de restaurant marocain élégante avec zelliges, lampes en laiton et caisse tactile sur le comptoir" data-i18n-alt="alt_restaurant" width="1280" height="960" loading="lazy">
+          <figcaption>
+            <h3 data-i18n="type_restaurant">Restaurants</h3>
+            <p data-i18n="gal_restaurant_d">Service en salle, tajines et additions sans stress, même aux heures de pointe.</p>
+          </figcaption>
+        </figure>
+        <figure class="gcard reveal">
+          <img src="assets/photo-cafe.jpg" alt="Barista versant un thé à la menthe derrière le comptoir d'un café marocain ensoleillé" data-i18n-alt="alt_cafe" width="1280" height="960" loading="lazy">
+          <figcaption>
+            <h3 data-i18n="type_cafe">Cafés</h3>
+            <p data-i18n="gal_cafe_d">Thé à la menthe, espresso et croissants : encaissez vite, servez chaud.</p>
+          </figcaption>
+        </figure>
+        <figure class="gcard reveal">
+          <img src="assets/photo-boulangerie.jpg" alt="Boulanger devant une vitrine de croissants, msemen, baghrir et chebakia dans une boulangerie marocaine" data-i18n-alt="alt_bakery" width="1280" height="960" loading="lazy">
+          <figcaption>
+            <h3 data-i18n="type_bakery">Boulangeries</h3>
+            <p data-i18n="gal_bakery_d">Khobz, msemen et chebakia dès l'aube — le stock suit tout seul.</p>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
   <!-- MODULES -->
   <section id="modules" class="modules">
     <div class="wrap">
-      <p class="kicker">Bi3Cash</p>
+      <p class="kicker reveal">Bi3Cash</p>
       <h2 class="sec-title reveal" data-i18n="mod_title">La suite complète</h2>
       <p class="sec-sub reveal" data-i18n="mod_sub">Chaque module est inclus dans l'application.</p>
       <div class="mod-grid">
@@ -140,7 +251,7 @@
   <!-- HOW -->
   <section id="comment">
     <div class="wrap">
-      <p class="kicker">Bi3Cash</p>
+      <p class="kicker reveal">Bi3Cash</p>
       <h2 class="sec-title reveal" data-i18n="how_title">Comment ça marche</h2>
       <p class="sec-sub reveal" data-i18n="how_sub">Opérationnel en quelques minutes.</p>
       <div class="steps">
@@ -175,7 +286,7 @@
   <!-- PRICING -->
   <section id="tarifs">
     <div class="wrap">
-      <p class="kicker">Bi3Cash</p>
+      <p class="kicker reveal">Bi3Cash</p>
       <h2 class="sec-title reveal" data-i18n="price_title">Tarifs simples</h2>
       <p class="sec-sub reveal" data-i18n="price_sub">Commencez gratuitement.</p>
       <div class="prices">
@@ -193,7 +304,7 @@
           <div class="amount alt"><span data-i18n="price_yearly">400 DH / an</span></div>
           <span class="save" data-i18n="price_save"></span>
           <ul><li data-i18n="pp1"></li><li data-i18n="pp2"></li><li data-i18n="pp3"></li><li data-i18n="pp4"></li><li data-i18n="pp5"></li><li data-i18n="pp6"></li><li data-i18n="pp7"></li></ul>
-          <a class="btn gold" href="https://charming-toffee-105885.netlify.app/" target="_blank" rel="noopener" data-i18n="price_cta">Commencer gratuitement</a>
+          <a class="btn gold shine" href="https://charming-toffee-105885.netlify.app/" target="_blank" rel="noopener" data-i18n="price_cta">Commencer gratuitement</a>
         </div>
       </div>
       <p class="trial" data-i18n="trial_note"></p>
@@ -204,7 +315,7 @@
   <!-- FAQ -->
   <section id="faq">
     <div class="wrap">
-      <p class="kicker">Bi3Cash</p>
+      <p class="kicker reveal">Bi3Cash</p>
       <h2 class="sec-title reveal" data-i18n="faq_title">Questions fréquentes</h2>
       <p class="sec-sub reveal" data-i18n="faq_sub"></p>
       <div class="faq-list">
@@ -233,7 +344,7 @@
   <div class="wrap">
     <div class="foot-grid">
       <div>
-        <img class="foot-logo" src="assets/logo.png" alt="Bi3Cash">
+        <img class="foot-logo" src="assets/logo-small.png" alt="Bi3Cash" width="145" height="97">
         <p class="foot-tag" data-i18n="footer_tag"></p>
       </div>
       <div class="foot-links">
