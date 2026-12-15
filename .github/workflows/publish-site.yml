@@ -1,0 +1,43 @@
+name: Publish Bi3Cash site (new prices)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify zip SHA-256
+        run: |
+          echo "f1eb22531ea9892ea71d914f3c42f996302928a83dd03ad42d6e83b0400f1806  bi3cash-site.zip" | sha256sum -c -
+      - name: Unzip and verify site
+        run: |
+          set -e
+          rm -rf /tmp/site
+          mkdir -p /tmp/site
+          unzip -q bi3cash-site.zip -d /tmp/site
+          test -f /tmp/site/index.html
+          test -f /tmp/site/assets/i18n.js
+          test -f /tmp/site/assets/styles.css
+          test -f /tmp/site/assets/main.js
+          test -f /tmp/site/confidentialite/index.html
+          test -f /tmp/site/robots.txt
+          test -f /tmp/site/sitemap.xml
+          ls -la /tmp/site
+          ls -la /tmp/site/assets
+      - name: Replace tree, remove zip and workflow, push
+        run: |
+          set -e
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          find . -mindepth 1 -maxdepth 1 ! -name '.git' ! -name 'CNAME' ! -name '.nojekyll' -exec rm -rf {} +
+          cp -a /tmp/site/. .
+          rm -f bi3cash-site.zip
+          rm -rf .github
+          test -f CNAME
+          cat CNAME
+          git add -A
+          git status --short
+          git commit -m "Publish rebuilt Bi3Cash site: new prices 75 DH/month, 500 DH/year"
+          git push
